@@ -1,0 +1,13 @@
+name = "Enchanted Fishing Line"
+filename = "enchanted_fishing_line-1.1.1-forge-1.20.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "f5145b4cf3c013a2791facc20a36f33abb3dcc1c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9617450
+project-id = 1597536

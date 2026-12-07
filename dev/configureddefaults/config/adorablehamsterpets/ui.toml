@@ -1,0 +1,2 @@
+# If true, completely disables the announcement bell icon for all players on the server, overriding their client settings, including 'Enable Announcements (Client).'
+serverDisableAnnouncements = true

@@ -11,7 +11,7 @@ run_refresh() {
     echo "=== Refreshing $target ==="
     (
         cd "$target" || exit 1
-        powershell.exe -ExecutionPolicy Bypass -File ./update-custom-toml.ps1
+        powershell.exe -ExecutionPolicy Bypass -File "$(pwd -W)\\update-custom-toml.ps1"
         packwiz refresh
     )
     echo ""

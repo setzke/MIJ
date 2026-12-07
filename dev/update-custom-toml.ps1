@@ -1,26 +1,25 @@
 $CurrentFolder = Split-Path -Leaf $PSScriptRoot
-$IgnoreFile = Join-Path $PSScriptRoot ".packwizignore"
+$RepoName = Split-Path -Leaf (Split-Path -Parent $PSScriptRoot)
+$PwTomlFiles = Get-ChildItem -Path $PSScriptRoot -Recurse -Filter "*.pw.toml"
 
-if (-not (Test-Path $IgnoreFile)) {
-    Write-Host "Could not find .packwizignore in $PSScriptRoot" -ForegroundColor Red
-    exit
-}
+foreach ($PwToml in $PwTomlFiles) {
+    $Content = Get-Content $PwToml.FullName -Raw
 
-$Lines = Get-Content $IgnoreFile | Where-Object { $_ -match '\S' -and $_ -notmatch '^#' }
+    if ($Content -match 'url\s*=\s*"https?://(?:setzke\.github\.io|raw\.githubusercontent\.com/setzke)/') {
+        $Updated = $Content -replace '(url\s*=\s*"https?://(?:setzke\.github\.io|raw\.githubusercontent\.com/setzke)/)[^/]+(?:/(?:main|dev))?/', "`$1$RepoName/$CurrentFolder/"
 
-foreach ($Line in $Lines) {
-    $RelPath = $Line.Trim().TrimStart('/') -replace '/', '\'
-    $TargetFile = Join-Path $PSScriptRoot $RelPath
-    $PwTomlFile = "$TargetFile.pw.toml"
+        if ($Updated -match 'filename\s*=\s*"([^"]+)"') {
+            $RawFile = Join-Path $PwToml.DirectoryName $Matches[1]
+            if (Test-Path $RawFile) {
+                $NewHash = (Get-FileHash -Path $RawFile -Algorithm SHA256).Hash.ToLower()
+                $Updated = $Updated -replace 'hash\s*=\s*"[a-fA-F0-9]{64}"', "hash = `"$NewHash`""
+            }
+        }
 
-    if ((Test-Path $TargetFile) -and (Test-Path $PwTomlFile)) {
-        $NewHash = (Get-FileHash -Path $TargetFile -Algorithm SHA256).Hash.ToLower()
-        $Content = Get-Content $PwTomlFile -Raw
-
-        $Content = $Content -replace '(url\s*=\s*"[^"]*)/(main|dev)/', "`$1/$CurrentFolder/"
-        $Content = $Content -replace 'hash\s*=\s*"[a-fA-F0-9]{64}"', "hash = `"$NewHash`""
-
-        Set-Content -Path $PwTomlFile -Value $Content -NoNewline
-        Write-Host "[$CurrentFolder] Updated URL & SHA256: $RelPath.pw.toml" -ForegroundColor Green
+        if ($Updated -ne $Content) {
+            Set-Content -Path $PwToml.FullName -Value $Updated -NoNewline
+            $RelPath = $PwToml.FullName.Substring($PSScriptRoot.Length + 1)
+            Write-Host "[$CurrentFolder] Updated URL & SHA256: $RelPath" -ForegroundColor Green
+        }
     }
 }

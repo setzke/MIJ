@@ -1,0 +1,13 @@
+name = "Controlify: Forgified"
+filename = "controlify-forgified-2.1.9-mc1.20.1-forge.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "3f40dfbb7c39809168899a01ccba44762c334f0b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7719971
+project-id = 1377533

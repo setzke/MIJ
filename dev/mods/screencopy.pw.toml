@@ -1,0 +1,13 @@
+name = "Screencopy (Fabric/Forge)"
+filename = "screenshotcopy-forge-1.2.2-fix.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ee186982038f6e050f877e8d904e55c82e1ffc53"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6757656
+project-id = 574902
