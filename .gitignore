@@ -1,5 +1,13 @@
-# Exclude (exported CurseForge) zip files in root directory
+# Exclude exported zips in root, /main/, and /dev/ (without blocking /zips/ or /resourcepacks/*.zip)
 /*.zip
+/main/*.zip
+/dev/*.zip
+
+# Exclude duplicate unsup.jar binaries in /zips/ (they are still bundled inside the tracked .zip files)
+/zips/**/unsup.jar
+
+# Exclude local main-only override backup folder
+/main-overrides/
 
 # Exclude exported Modrinth modpacks
 *.mrpack

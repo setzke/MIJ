@@ -1,8 +1,20 @@
-Prism & CurseForge zips to import:
-```
-https://github.com/setzke/MIJ/releases/download/v0.6.2/MIJ.base.Prism.zip
-https://github.com/setzke/MIJ/releases/download/v0.6.2/MIJ.base.CF.zip
-```
-For CurseForge, yes include unsup.jar when asked. Additionally, edit the profile and add to this JVM argument:
+# Midnight in January
 
-`-javaagent:unsup.jar`
+Short description of the modpack goes here.
+
+> **CurseForge Users:** After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar` to **Additional Arguments** *before* launching for the first time, otherwise mods and default keybinds will not download.
+
+### Downloads
+
+| Platform | Main (Stable) | Dev (Testing) |
+| :--- | :--- | :--- |
+| **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/MIJ/zips/main/Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/MIJ/zips/dev/Prism.zip) |
+| **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/MIJ/zips/main/CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/MIJ/zips/dev/CurseForge.zip) |
+| **Server** | [Download Server.zip](https://setzke.github.io/MIJ/zips/main/Server.zip) | [Download Server.zip (Dev)](https://setzke.github.io/MIJ/zips/dev/Server.zip) |
+
+<details>
+<summary>Changelog / Notes</summary>
+
+* Initial release!
+
+</details>
