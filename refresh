@@ -43,7 +43,7 @@ run_unsup() {
     echo ""
 }
 
-# Downloads the matching Forge or Fabric server jar based on pack.toml
+# Downloads the matching Forge or Fabric server jar & generates user_jvm_args.txt from pack.toml
 run_loader() {
     if [ ! -f "./zips/update-loader.ps1" ]; then
         echo "❌ Could not find ./zips/update-loader.ps1!"

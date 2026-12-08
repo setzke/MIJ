@@ -16,10 +16,13 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 ## Changelog
 
 ### Dec 7, 2026
-* Add Forge jar to server zip
+* Add java args for server (I CAN FINALLY TEST SERVER!?)
 
 <details>
 <summary>Older Updates</summary>
+
+### Dec 7, 2026
+* Add Forge jar to server zip
 
 ### Dec 7, 2026
 * Removed mod pack-analytics.

@@ -3,7 +3,7 @@ if (-not (Test-Path (Join-Path $PSScriptRoot "main\Server\unsup.jar"))) {
     & (Join-Path $PSScriptRoot "update-unsup.ps1")
 }
 
-# Safeguard: auto-download the Forge or Fabric server jar based on pack.toml
+# Safeguard: auto-download the Forge or Fabric server jar & generate user_jvm_args.txt based on pack.toml
 & (Join-Path $PSScriptRoot "update-loader.ps1")
 
 $RepoName = Split-Path -Leaf (Split-Path -Parent $PSScriptRoot)
