@@ -15,11 +15,14 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 
 ## Changelog
 
-### Dec 7, 2026
-* Fixed client vs server side mod so I can join the test server
+### Dec 8, 2026
+* Removed lazy default ops.json, put default world in server zip, rebalancing the lazy.
 
 <details>
 <summary>Older Updates</summary>
+
+### Dec 7, 2026
+* Fixed client vs server side mod so I can join the test server
 
 ### Dec 7, 2026
 * Forgot to add unsup.jar! Pretty important! Zips updated.

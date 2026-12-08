@@ -1,0 +1,138 @@
+
+[playerConfig]
+	version = 18
+
+	[playerConfig.claims]
+		name = "spawn"
+		color = 16708338
+		protectClaimedChunks = true
+
+		[playerConfig.claims.protection]
+			overrideMobGriefingRule = true
+			dispenserBarrier = false
+			playerDeathLoot = "N"
+
+			[playerConfig.claims.protection.exceptions]
+				itemTossRedirect = true
+				mobLoot = "E"
+				itemTossOther = "E"
+				itemTossMobs = "E"
+				itemTossPlayers = "E"
+				playerLightning = "E"
+				raids = false
+				naturalSpawnHostile = false
+				naturalSpawnFriendly = true
+				spawnersHostile = false
+				spawnersFriendly = true
+				projectileHitHostileSpawn = "N"
+				projectileHitFriendlySpawn = "E"
+				chorusFruitTeleport = "E"
+				netherPortalsPlayers = "E"
+				netherPortalsMobs = "E"
+				netherPortalsOther = "E"
+				itemUse = "E"
+				itemPickupPlayers = "E"
+				itemPickupMobs = "E"
+				itemPickupRedirect = true
+				xpPickup = "E"
+				entitiesByPlayers = "E"
+				entitiesByMobs = "N"
+				entitiesByOther = "N"
+				entitiesRedirect = true
+				entitiesByExplosions = false
+				entitiesByFire = false
+				playersRedirect = true
+				playersByOther = false
+				playersByMobs = false
+				playersByPlayers = false
+				tripwireByOther = "E"
+				tripwireByMobs = "E"
+				tripwireByPlayers = "E"
+				platesByOther = "E"
+				platesByMobs = "E"
+				platesByPlayers = "E"
+				targetsByProjectiles = "E"
+				buttonsByProjectiles = "E"
+				cropTrample = false
+				blocksRedirect = true
+				fireSpread = false
+				reclaimable = "N"
+				canClaimNextTo = "N"
+
+				[playerConfig.claims.protection.exceptions.groups]
+
+					[playerConfig.claims.protection.exceptions.groups.entity]
+
+						[playerConfig.claims.protection.exceptions.groups.entity.barrier]
+							Players = "E"
+							Ender_Pearls = "E"
+
+						[playerConfig.claims.protection.exceptions.groups.entity.droppedItemAccess]
+							Villagers = "E"
+							Piglins = "E"
+							Foxes = "E"
+
+						[playerConfig.claims.protection.exceptions.groups.entity.handInteract]
+							Item_Frames = "E"
+
+						[playerConfig.claims.protection.exceptions.groups.entity.interact]
+							Traders = "E"
+							Armor_Stands = "E"
+							Players = "E"
+
+						[playerConfig.claims.protection.exceptions.groups.entity.break]
+							Livestock = "N"
+
+						[playerConfig.claims.protection.exceptions.groups.entity.entityAccess]
+							Zombies = "N"
+
+						[playerConfig.claims.protection.exceptions.groups.entity.playerAccess]
+							Zombies = "N"
+
+						[playerConfig.claims.protection.exceptions.groups.entity.blockAccess]
+							Villagers = "E"
+
+					[playerConfig.claims.protection.exceptions.groups.item]
+
+						[playerConfig.claims.protection.exceptions.groups.item.interact]
+							Books = "E"
+
+					[playerConfig.claims.protection.exceptions.groups.block]
+
+						[playerConfig.claims.protection.exceptions.groups.block.interact]
+							Doors = "E"
+							Controls = "E"
+							Chests = "E"
+							Barrels = "E"
+							Ender_Chests = "E"
+							Shulker_Boxes = "E"
+							Furnaces = "E"
+							Hoppers = "E"
+							Lecterns = "E"
+							Cartography_Tables = "E"
+							Grindstones = "E"
+							Stonecutters = "E"
+							Anvils = "E"
+							Dispenser-like = "E"
+							Smithing_Tables = "E"
+							Looms = "E"
+							Jukeboxes = "E"
+							Beds = "E"
+							Beacons = "E"
+							Enchanting_Tables = "E"
+							FarmersDelight = "E"
+							Butchery = "E"
+							Paragliders = "E"
+							Supplementaries = "E"
+							Waystones = "E"
+
+						[playerConfig.claims.protection.exceptions.groups.block.break]
+							Crops = "E"
+
+						[playerConfig.claims.protection.exceptions.groups.block.anyItemInteract]
+							FarmersDelight = "E"
+							Butchery = "E"
+							Paragliders = "N"
+							Waystones = "N"
+							Supplementaries = "N"
+

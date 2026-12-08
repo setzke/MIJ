@@ -7818,11 +7818,6 @@ hash = "a9421a7a29ac8ee6e0598ea20025ad2c30e6198b796324184600621743437c91"
 metafile = true
 
 [[files]]
-file = "ops.json.pw.toml"
-hash = "ea761f2c5ee4b91b87227a4e08015ffb8b8193dac02322d1951cf98980b0f42e"
-metafile = true
-
-[[files]]
 file = "resourcepacks/Quark Programmer Art.zip"
 hash = "41cb720cf256a12ea247b2f38068b363aa5b1675470c4b5aa66850701a78bc4d"
 
@@ -7988,7 +7983,7 @@ metafile = true
 
 [[files]]
 file = "server.properties.pw.toml"
-hash = "73a790b65d190f5621b893c8340b84143d15ca13c989b8d39207e3d77352fcd0"
+hash = "0a1a8a711fba0214feead565c76709d8b38df021e28574fd0daf9e1bec57c352"
 metafile = true
 
 [[files]]
