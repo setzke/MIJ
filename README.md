@@ -16,10 +16,13 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 ## Changelog
 
 ### Dec 7, 2026
-* Forgot to add unsup.jar! Pretty important! Zips updated.
+* Fixed client vs server side mod so I can join the test server
 
 <details>
 <summary>Older Updates</summary>
+
+### Dec 7, 2026
+* Forgot to add unsup.jar! Pretty important! Zips updated.
 
 ### Dec 7, 2026
 * Add java args for server (I CAN FINALLY TEST SERVER!?)
