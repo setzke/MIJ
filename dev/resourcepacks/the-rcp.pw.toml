@@ -1,6 +1,6 @@
 name = "The Rename Compat Project [Over 300 Mods Supported!]"
 filename = "The-RCP.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

@@ -2221,24 +2221,26 @@ file = "config/paxi/datapacks/EternalCrystal.zip"
 hash = "4b46eec60ab894aa86598ecc719fc72077927836d2e1a112fd031859fb8d4293"
 
 [[files]]
-file = "config/paxi/datapacks/Farmer's Delight Cutting Compat 1.0.zip"
-hash = "e7444cde0a4df808545b1b89daab457516ff6d879ee969a98957c00c5f1923a3"
-
-[[files]]
 file = "config/paxi/datapacks/Quark x FD Bark Cutting Compat.zip"
 hash = "427b8043a2f75efc9fc4306ded555e8bef2a8c62fea80247adf14f510efe71d4"
-
-[[files]]
-file = "config/paxi/datapacks/Supplementaries Compat 1.0.zip"
-hash = "c8ae1fe5df63bc985415ce09017948f65714f5befaa1f4c6d2f9a888f21ef432"
 
 [[files]]
 file = "config/paxi/datapacks/end_city_spacing.zip"
 hash = "c53a7f3822c51914d3fc64cc81294077cd03ef98503303aa3e6cd8ca24911ab1"
 
 [[files]]
+file = "config/paxi/datapacks/farmers-delight-cutting-compat.pw.toml"
+hash = "fbb73d79d822338366a6408327a56452294ca9296050b7c152d08d05918c64e5"
+metafile = true
+
+[[files]]
 file = "config/paxi/datapacks/formationsoverworldconfig.zip"
 hash = "56e19786aed6858fcb58ba370ffc3390901edbb9e11a92285e38956a1d6509fa"
+
+[[files]]
+file = "config/paxi/datapacks/supplementaries-compat.pw.toml"
+hash = "b61ae0df078cdd9961fd91013c707373ad84dd30df1bf9386626ae1b6c553260"
+metafile = true
 
 [[files]]
 file = "config/paxi/resourcepack_load_order.json"
@@ -2968,6 +2970,10 @@ hash = "b026e8505ae1ebb048793aa703b36d42887a7755862a95d0b8278f452b9a85f6"
 [[files]]
 file = "configureddefaults/config/fancymenu/customization/gamemenu.txt"
 hash = "bc6f0245527692e4058dd503c6fe400ab245105eab415833a56cdad0c40b9528"
+
+[[files]]
+file = "configureddefaults/config/fancymenu/customization/menu.txt"
+hash = "320228e11b829373e48eeafd23bcac6f2fb3146b93b18ad746fe4794ca9a20ef"
 
 [[files]]
 file = "configureddefaults/config/jei/client/jei-client.ini"
@@ -3980,10 +3986,6 @@ hash = "dd09817f017e50d991bc3d2506943e14133cb721222f12f27810d6401f765776"
 [[files]]
 file = "defaultconfigs/fancymenu/customization/mainsettings.txt"
 hash = "d5a37f283c7b45b666eeb31e8ab8f7ff4eb5a372da897dc5aa51a9008276e064"
-
-[[files]]
-file = "defaultconfigs/fancymenu/customization/menu.txt"
-hash = "7b31c06b73f97c273ad8c8cb2482ab20cd5a2c83f71687aa33a91d7c2dcc106d"
 
 [[files]]
 file = "defaultconfigs/fancymenu/customization/mods.txt"
@@ -5507,7 +5509,7 @@ hash = "a17881eac482eea28b245ca326466f280ab579dcdc059856d782d73087385fbe"
 
 [[files]]
 file = "mods/aaa-particles.pw.toml"
-hash = "795e51f6108d3e37491b8c66f0c6239f9dc2075bcca0630e2ad2944b6a5b7f64"
+hash = "2c3b32991d60b9e6f6533448cae4f7cbd14ef32a238d38aaadc78bf56685d5d2"
 metafile = true
 
 [[files]]
@@ -6197,7 +6199,7 @@ metafile = true
 
 [[files]]
 file = "mods/dynamiclights-reforged.pw.toml"
-hash = "8f2270a50a633db681826cbfb691e6efdb25e1e0c4702125c13d525b52fe229f"
+hash = "00a06884a4f8854fad85f2456c1d6c53ee09cc5e545a35e41cad24e82907a1ab"
 metafile = true
 
 [[files]]
@@ -6332,7 +6334,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitymodelshaderfix.pw.toml"
-hash = "37d82098917c365c348639b2535c8abdbd2d05ba2ad1e6ca9c9132f6e7b8b809"
+hash = "584d3c2dc331cdf2c79d334a4ea32ebab0af97771a907298b664bda32120af73"
 metafile = true
 
 [[files]]
@@ -6507,7 +6509,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "8f1af185eaf7a3451f710eeb9a762857b12ecbb3bff77043fa96c3c310a27621"
+hash = "b63ed8bcc2a146706d28ecbd059c5ecbb32a90d74b84b4d341629af4deb9f9e2"
 metafile = true
 
 [[files]]
@@ -6568,11 +6570,6 @@ metafile = true
 [[files]]
 file = "mods/hearths.pw.toml"
 hash = "aa2ee25935ff64f2626023b07c4a5eb750e3ea4a6225dc028d5fbe503d01e9c1"
-metafile = true
-
-[[files]]
-file = "mods/hex-casting.pw.toml"
-hash = "d9c706f5ea76a5e0e1847b5b3e065f0c99b28f2af0fd0ed291f988874ee45190"
 metafile = true
 
 [[files]]
@@ -7072,7 +7069,7 @@ metafile = true
 
 [[files]]
 file = "mods/obscure-api.pw.toml"
-hash = "227b91e7a854f08c41f062ff6d7681bc8de1f4a7c1e6a3c45ae54b250b732e8b"
+hash = "2efda21fd6792dd914a85bee5e2032cc1f72d319833807de3861ddfb2284b451"
 metafile = true
 
 [[files]]
@@ -7103,11 +7100,6 @@ metafile = true
 [[files]]
 file = "mods/owo-lib.pw.toml"
 hash = "9a0ab52020c3a2d073e71f07ce11b9d2d8ae0a17b8a3cf0c9227029a51df51c3"
-metafile = true
-
-[[files]]
-file = "mods/pack-analytics.pw.toml"
-hash = "1ba7983d2a871dd31cf9215dc810b0c95ed4c8bb9da8d4beb99ed28517519327"
 metafile = true
 
 [[files]]
@@ -7172,7 +7164,7 @@ metafile = true
 
 [[files]]
 file = "mods/polytone.pw.toml"
-hash = "1e4e004829ef42aadc2ed92e411a0b261d75df43a07bb1bf6ca5859c1c6488ea"
+hash = "934bbffec38eea5fa85dc29bf2dd9df6a4265c3ae06aa1ebf96c2473f8c8be46"
 metafile = true
 
 [[files]]
@@ -7332,7 +7324,7 @@ metafile = true
 
 [[files]]
 file = "mods/screencopy.pw.toml"
-hash = "e716089ce8ebc3a10d4c0c2231636d3b52691af846ac0f398ed56b9701a82363"
+hash = "44d0c2119e4d5bad907a028c73656a01dbd4232f3ebedf14a7e1984716c39cb9"
 metafile = true
 
 [[files]]
@@ -7372,7 +7364,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-discord-rpc.pw.toml"
-hash = "61b5546ef4f36242f32fbe9d3c5fc120a5f7c183a41b281c1113829354493013"
+hash = "d404de58c0ccc04a52a9b8d9540b355ee7a77c9c88c58ab1b4ffbf07d0357e7c"
 metafile = true
 
 [[files]]
@@ -7482,7 +7474,7 @@ metafile = true
 
 [[files]]
 file = "mods/sound-physics-remastered.pw.toml"
-hash = "6e9ed6f6746a95b05a899521662fca7ed48fd4effc52124c4db349a9d2966e8b"
+hash = "dc89c20e005637b2e4b624881d6264d045a22f4bb240b05569991516826c7569"
 metafile = true
 
 [[files]]
@@ -7826,8 +7818,9 @@ hash = "a9421a7a29ac8ee6e0598ea20025ad2c30e6198b796324184600621743437c91"
 metafile = true
 
 [[files]]
-file = "ops.json"
-hash = "140c4c10418380db378da14a7b2c1693204c7ecaef76f260db766b55b01b824c"
+file = "ops.json.pw.toml"
+hash = "ea761f2c5ee4b91b87227a4e08015ffb8b8193dac02322d1951cf98980b0f42e"
+metafile = true
 
 [[files]]
 file = "resourcepacks/Quark Programmer Art.zip"
@@ -7835,157 +7828,157 @@ hash = "41cb720cf256a12ea247b2f38068b363aa5b1675470c4b5aa66850701a78bc4d"
 
 [[files]]
 file = "resourcepacks/alagard-font.pw.toml"
-hash = "5a423f728be0353ba0a42678ea275b0f95b2dd2a2b6f7d66c45f7f7f09e9be39"
+hash = "84cf891c553bbf663c5b3bdec4b2b5ffb8d32de7740bca4aaa839ebc72ba2362"
 metafile = true
 
 [[files]]
 file = "resourcepacks/armor-trim-compats.pw.toml"
-hash = "a21026fd18da066dd0a3ada64aaabe59f7ddfdc70519bc848d956cb37d4b9282"
+hash = "cae23ba57ab7c94e561f47674493031d8482a2228fb75d673268575d5abbee4d"
 metafile = true
 
 [[files]]
 file = "resourcepacks/ashen-16x.pw.toml"
-hash = "614418ba8d7a7f258cb86a61a6e98b34f46d87f4b6691dee05dc9ffbf27e663e"
+hash = "419237f14326dd967eb1926af9053873cdeba403359fec989cfc250716cba926"
 metafile = true
 
 [[files]]
 file = "resourcepacks/ashen-appleskin-support.pw.toml"
-hash = "ad161d0528839826eee152ea87cccdd45d96bc48fc62b59c46fc0586e8d50fd2"
+hash = "eae670edc3e8c0330baf12e3fea35f48b4947b839b25f83028e1f210b2bd7618"
 metafile = true
 
 [[files]]
 file = "resourcepacks/ashen-better-end-support.pw.toml"
-hash = "ffc02e485b9323cf1adc4323e1473c85086868e84de5992de28b2e7541ee90cd"
+hash = "58a341e4e1d3bab2428437534f2d911da4c591b3c9f9ef3054d550fccab1f88c"
 metafile = true
 
 [[files]]
 file = "resourcepacks/ashen-custom-mobs-x-fresh-animations.pw.toml"
-hash = "7496418c9a7521d9e2b1f8120cece97794bd0e0cf23981ff8762ac24bca24508"
+hash = "9b72d128750eef76dd6edaaec6a13927b4c8f05a3b1e2c148557a5bd379b82d4"
 metafile = true
 
 [[files]]
 file = "resourcepacks/ashen-eldritch-end-support.pw.toml"
-hash = "9cd309a386f538b65f2b6ebac8bb679461a69610cacdc9d907005dfaeb2ee72a"
+hash = "45e7b4cc88e703fa7e33a17adf5eaaeb214351fc8fd79dc2842e49d002ce4a9c"
 metafile = true
 
 [[files]]
 file = "resourcepacks/ashen-fear-nightfall-remains-of-chaos.pw.toml"
-hash = "ede69455caeabe1d2a43bf655b64e480480d9151e50d98276df902a388e3123a"
+hash = "48532e3c3bf30bc6946c0b877b5551b4277f9798d241422944705ba09cd68e09"
 metafile = true
 
 [[files]]
 file = "resourcepacks/ashen-regions-unexplored-support.pw.toml"
-hash = "5001ede91b9f95ff42dcc416b5bf0cdde8dab9b864cf0780ead30c90bef45afb"
+hash = "6c6776744e81c81ed7d5be51cdf661d7cf85dd36132a00be4822d7096f01ae19"
 metafile = true
 
 [[files]]
 file = "resourcepacks/ashen-ribbits-compat.pw.toml"
-hash = "cf32ecb72e3ee8a06172bade5fb3f0df720795558ec4dfa12eb0d12e84a74a37"
+hash = "f2c4a684ce1174733e04afafae0815295779d55fdd5e248a7708db0d0e1ee990"
 metafile = true
 
 [[files]]
 file = "resourcepacks/beautiful-enchanted-books.pw.toml"
-hash = "ffdde8eb8549fd938e99363c2e4828ae76679c04f6981699ee6c136fdf88a1c0"
+hash = "25f0505c7a9ad856810abbcfb22b790ee4c56ae6f7013fa21221458ffbbcf5ff"
 metafile = true
 
 [[files]]
 file = "resourcepacks/better-betterx.pw.toml"
-hash = "33ecac9fe967f306b93ecb669265a0a1dd8d5e751e86f07c115a15d540efdcb2"
+hash = "b4d44197f5f05da279764beb34a53ca33fa42a09e9ece283915bf725cd79cf0b"
 metafile = true
 
 [[files]]
 file = "resourcepacks/boss-refreshed.pw.toml"
-hash = "d204df07b6d6067b579c110510d25cafd3bbfa7ee3ea3386a0d8a829d114c12b"
+hash = "755c5a793dec281cbb3bab65e5477d7da7bb92144a80225befb8005dc8ab6980"
 metafile = true
 
 [[files]]
 file = "resourcepacks/cassette-music-disc-countxd.pw.toml"
-hash = "b6ba139be15f99ad7c289d5ab064e67c6e799936bc40eed12d27d2f953134839"
+hash = "5e4a33ff1028ad68467b9e5b72d462cd545eb3840a1284ef90f6a7aaad7ffe7f"
 metafile = true
 
 [[files]]
 file = "resourcepacks/cosy-pigeon.pw.toml"
-hash = "af548d03d4da94dca4d425364ecc688940e02296c176a1fca9b8c7ccc929715e"
+hash = "9c52fdc11d013950e7ef441de6e6ea386dd79bcb48efaa88a6005461d8cbacc9"
 metafile = true
 
 [[files]]
 file = "resourcepacks/dark-fantasy-loading-screens.pw.toml"
-hash = "c6cfa010c3bde5f1bb9441ca3977bc8988734b70bd2defe5ef7d83f2c5e5a31f"
+hash = "312871d435513a2904ffab638d730f4d61d20fca7d4e5d8b8972fc6449191226"
 metafile = true
 
 [[files]]
 file = "resourcepacks/enchantment-descriptions-compat.pw.toml"
-hash = "288f9f1f17f546ad8df99add740a415f670accfefac65b545ff5da8c99a0306a"
+hash = "6354f0c4b04a8cff72666c63858c1f03f35dd39d5f420fd08bcc0fd855a9a5a7"
 metafile = true
 
 [[files]]
 file = "resourcepacks/enhancedvisual-pixelated.pw.toml"
-hash = "97fc6f322c735434313528746c38e5d5db85ea49ac379cfd06af32d42cc348b3"
+hash = "389ab7523d8bb0ed970de8068205f1c74637dc2955bed660aa664fd1a1798e2e"
 metafile = true
 
 [[files]]
 file = "resourcepacks/fa-player-extension.pw.toml"
-hash = "fa1d7ba075806a4650ed488c13d5f0f8debfdb5b248edb0fc428ce2859baf728"
+hash = "79c937bc233993d9498950669f594a6a81e8ccd84f80251487d881dcd827880f"
 metafile = true
 
 [[files]]
 file = "resourcepacks/fasten.pw.toml"
-hash = "2046d2866444e60eaf91acc9b776d663a166a44d8146a1cd640abcbc572cc8f5"
+hash = "e9bab0b659acd4cfaec0aa979677ad1adf088f34fc95f6bd4ae2da96c0ad9942"
 metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations-extensions.pw.toml"
-hash = "eaf08255b9381006fa58b58999d161af3975b3132aeddb3b50b1a6e8af495193"
+hash = "23e56abc11df09a45f7efa9767820a7b87b9102fecadd6546d4fe627587d2acc"
 metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
-hash = "82ba07233e117566be65949efa07f5b956ddfaaec8af5a52ea9b1cd5163d2a2d"
+hash = "517dae188ff4e8aa3303b9f5f733f373278109c13722d93e232d0cb01d935d5a"
 metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-waystones-texture.pw.toml"
-hash = "23d164c33bf90a491da64c2ec0441bd7879435a7f8f1bdfb86312794f1738f71"
+hash = "83f761f929dcbb3fccafc5a98fa409352e4fee5128f95b21cf2c8de49e8c0dda"
 metafile = true
 
 [[files]]
 file = "resourcepacks/just-expressions.pw.toml"
-hash = "8b43b79582470b83eb8048a186b229d3c52a0e45a782a31873b6bd663489b001"
+hash = "11366386d00f8e7d47d336ce817aaee6fd1b34bcee99f9354f3cd4f72b84d3de"
 metafile = true
 
 [[files]]
 file = "resourcepacks/macaws-bridges-ashen-compat.pw.toml"
-hash = "87792eaa3172ad220a03f242627d371dc565e8b641360e4de6291d7f954d0020"
+hash = "ce41b1ab65a38e5021f234a34cedaf1c2b2e4785cb7ed47bbca9e43050061d2c"
 metafile = true
 
 [[files]]
 file = "resourcepacks/mobs-refreshed-fresh-animations.pw.toml"
-hash = "0a87d721c5071d605cd861e5de1213b13bce035504a1c353694deca193b8ffea"
+hash = "454feeaa0d952740a9dda6c7d95d566e2ad15da701075022bcf0f94edadc7c79"
 metafile = true
 
 [[files]]
 file = "resourcepacks/modded-omelet.pw.toml"
-hash = "e2306ed919032d85f554bb28fa3cec00bd1cb20a8897322146389c2590e4335a"
+hash = "78f972534cc824cfbafc40c412214fb0506e9a1a070aece1b1d3fb883f54369a"
 metafile = true
 
 [[files]]
 file = "resourcepacks/quark-x-farmers-delight-bark-cutting-compat.pw.toml"
-hash = "0f4ca88943df59c64b2fbe0fb6e959a5f3c71860bc0c2182662c01536be39749"
+hash = "96b158962b78a41413640bbaa79a46658ea6f9a982c96ab118ef365a4751bd87"
 metafile = true
 
 [[files]]
 file = "resourcepacks/rainbows-foliage.pw.toml"
-hash = "d640f3d07dc73102ac3814d929b4feef8eff702f562d504d1f7966e3992603a5"
+hash = "8b3e17d19dbef47c1ed0203f9086b4c373b005d995678f44e93fa8e1837ffcab"
 metafile = true
 
 [[files]]
 file = "resourcepacks/the-rcp.pw.toml"
-hash = "5a9e792f11aa66f7a7e623ac44f903b5cc306e3e0864bc4315554ff28dbe6187"
+hash = "7634c648b4befb2acd67b0873eec1a8bff0ca7580d0797be6cb4620ab31c4577"
 metafile = true
 
 [[files]]
 file = "resourcepacks/via-romana-ashen-compat.pw.toml"
-hash = "25d2d1207fed78c775eb694eadbb9493718a1f5cb5ef2dd06f592cd673f27b63"
+hash = "b7f1854386b1460c0a72437feeb5acc23da16e08b8064633d8db79c580e60243"
 metafile = true
 
 [[files]]
@@ -8011,21 +8004,11 @@ file = "shaderpacks/Insanity-Shader-Universal-v1.650.zip.txt"
 hash = "6e86153c5ff059231c45728b84a22991e83fac814d991bda58622bf25caaf20a"
 
 [[files]]
-file = "shaderpacks/farmers-delight-cutting-compat.pw.toml"
-hash = "fbb73d79d822338366a6408327a56452294ca9296050b7c152d08d05918c64e5"
-metafile = true
-
-[[files]]
 file = "shaderpacks/hysteria-shaders.pw.toml"
-hash = "1841c267e627188275feb877ff1a7a726ed1ecb329a011e4441bbdebe47143e2"
+hash = "979e9372ca572a0bf820e7fdc05b0924dba0f2ddb60d10d30c3e5fab13a15fc2"
 metafile = true
 
 [[files]]
 file = "shaderpacks/insanity-shader.pw.toml"
-hash = "5408f2e2dc93c0ad15ceee15bd6370e1ad052887df7ef1a6c8188fd1a049b3d1"
-metafile = true
-
-[[files]]
-file = "shaderpacks/supplementaries-compat.pw.toml"
-hash = "b61ae0df078cdd9961fd91013c707373ad84dd30df1bf9386626ae1b6c553260"
+hash = "fac24b0a875dae1d7a19aafb398f33ed74723054eef87dec4cfd43c2ebf06c9b"
 metafile = true

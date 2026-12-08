@@ -1,6 +1,6 @@
 name = "Via Romana Ashen Compat"
 filename = "Via-Romana-Ashen-Compat.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

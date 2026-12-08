@@ -1,6 +1,6 @@
 name = "Mobs Refreshed + Fresh Animations"
 filename = "mobs-refreshed-fa-v2.2.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

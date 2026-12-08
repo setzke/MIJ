@@ -1,6 +1,6 @@
 name = "Ashen + Ribbits Compat"
 filename = "Ashen + Ribbits 1.20–1.21.1.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

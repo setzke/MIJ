@@ -1,6 +1,6 @@
 name = "Armor Trim Compat"
 filename = "Armor Trim Compat 1.5.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

@@ -1,6 +1,6 @@
 name = "AAA Particles"
 filename = "aaa_particles-forge-1.20.1-2.3.4.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

@@ -1,6 +1,6 @@
 name = "Ashen 16x"
 filename = "Ashen_16x.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

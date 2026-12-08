@@ -1,6 +1,6 @@
 name = "Ashen + Eldritch End Support"
 filename = "Ashen_Eldritch_End_Support_1.0.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

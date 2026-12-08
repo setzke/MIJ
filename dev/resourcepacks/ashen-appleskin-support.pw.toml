@@ -1,6 +1,6 @@
 name = "Ashen + Appleskin Support"
 filename = "Ashen_Appleskin_Support_1.1.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

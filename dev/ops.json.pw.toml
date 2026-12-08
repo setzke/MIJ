@@ -1,0 +1,8 @@
+name = "ops"
+filename = "ops.json"
+side = "server"
+
+[download]
+url = "https://setzke.github.io/MIJ/dev/ops.json"
+hash-format = "sha256"
+hash = "140c4c10418380db378da14a7b2c1693204c7ecaef76f260db766b55b01b824c"

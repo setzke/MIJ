@@ -1,6 +1,6 @@
 name = "Ashen + Fear Nightfall: Remains of Chaos"
 filename = "Ashen_FN_Remains_of_Chaos.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

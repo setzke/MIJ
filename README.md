@@ -9,17 +9,24 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 
 | Platform | Main (Stable) | Dev (Testing) |
 | :--- | :--- | :--- |
-| **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/MIJ/zips/main/Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/MIJ/zips/dev/Prism.zip) |
-| **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/MIJ/zips/main/CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/MIJ/zips/dev/CurseForge.zip) |
-| **Server** | [Download Server.zip](https://setzke.github.io/MIJ/zips/main/Server.zip) | [Download Server.zip (Dev)](https://setzke.github.io/MIJ/zips/dev/Server.zip) |
+| **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/MIJ/zips/main/MIJ-Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/MIJ/zips/dev/MIJ-dev-Prism.zip) |
+| **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/MIJ/zips/main/MIJ-CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/MIJ/zips/dev/MIJ-dev-CurseForge.zip) |
+| **Server** | [Download Server.zip](https://setzke.github.io/MIJ/zips/main/MIJ-Server.zip) | [Download Server.zip (Dev)](https://setzke.github.io/MIJ/zips/dev/MIJ-dev-Server.zip) |
 
 ## Changelog
 
 ### Dec 7, 2026
-* Migrated over FN-MIJ to MIJ/dev. Untested. May still have packwiz configs to iron out.
+* Removed mod pack-analytics.
+* Modified zips to include repo name.
+* Cleaned up some files to be server-side or client-side only.
+* Moved two data packs that somehow ended up in shaderpacks dir
+* MIJ title screen graphic now takes you to the mod list!
 
 <details>
 <summary>Older Updates</summary>
+
+### Dec 7, 2026
+* Migrated over FN-MIJ to MIJ/dev. Untested. May still have packwiz configs to iron out.
 
 ### Dec 6, 2026
 * Initial release!

@@ -1,6 +1,6 @@
 name = "Ashen + Better End Support"
 filename = "Ashen_Better_End_Support_1.1.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

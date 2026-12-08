@@ -1,6 +1,6 @@
 name = "Ashen Custom Mobs x Fresh Animations"
 filename = "Ashen_Custom_Mobs_x_Fresh_Animations.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

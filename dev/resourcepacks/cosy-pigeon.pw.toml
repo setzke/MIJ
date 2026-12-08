@@ -1,6 +1,6 @@
 name = "Cosy pigeon"
 filename = "Cosy pigeon.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

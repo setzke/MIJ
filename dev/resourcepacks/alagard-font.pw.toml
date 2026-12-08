@@ -1,6 +1,6 @@
 name = "Alagard Font"
 filename = "Alagard Font.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

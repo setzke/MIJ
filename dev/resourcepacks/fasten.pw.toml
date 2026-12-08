@@ -1,6 +1,6 @@
 name = "Fasten [An Ashen compatibility pack]"
 filename = "Fasten_FNRoC_1.20.1.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

@@ -1,6 +1,6 @@
 name = "Better BetterX"
 filename = "BetterBetterX-v1.1-noStone.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

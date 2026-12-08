@@ -11,6 +11,7 @@
 /configureddefaults/config/DistantHorizons.toml
 /server.properties
 /server-icon.png
+/ops.json
 
 # Excludes windows folder icon config
 desktop.ini

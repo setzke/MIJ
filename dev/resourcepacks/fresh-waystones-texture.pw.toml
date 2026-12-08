@@ -1,6 +1,6 @@
 name = "Fresh Waystones Texture"
 filename = "fresh_waystones.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

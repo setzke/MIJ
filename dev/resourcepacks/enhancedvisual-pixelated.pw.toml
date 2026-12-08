@@ -1,6 +1,6 @@
 name = "EnhancedVisual Pixelated"
 filename = "Pixelated_v1.3.4_EnhancedVisuals(nox_cgt).zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

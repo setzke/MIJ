@@ -1,6 +1,6 @@
 name = "Macaw's Bridges Ashen Compat"
 filename = "Macaw-s-Bridges-Ashen-Compat.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

@@ -1,6 +1,6 @@
 name = "Ashen + Regions Unexplored Support"
 filename = "Ashen_Regions_Unexplored_Support_1.0.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"
