@@ -1,13 +1,17 @@
-# Auto-download unsup.jar if missing (e.g., on a fresh git clone)
+# Safeguard: auto-download unsup.jar if missing (e.g., right after cloning the repo)
 if (-not (Test-Path (Join-Path $PSScriptRoot "main\Server\unsup.jar"))) {
     & (Join-Path $PSScriptRoot "update-unsup.ps1")
 }
+
+# Safeguard: auto-download the Forge or Fabric server jar based on pack.toml
+& (Join-Path $PSScriptRoot "update-loader.ps1")
 
 $RepoName = Split-Path -Leaf (Split-Path -Parent $PSScriptRoot)
 $Targets = @("main", "dev")
 $Platforms = @("CurseForge", "Prism", "Server")
 
 foreach ($Target in $Targets) {
+    # Omit "-main" on stable releases for cleaner player filenames; keep "-dev" on test builds
     $Prefix = if ($Target -eq "main") { $RepoName } else { "$RepoName-$Target" }
 
     foreach ($Platform in $Platforms) {

@@ -3,8 +3,10 @@
 /main/*.zip
 /dev/*.zip
 
-# Exclude duplicate unsup.jar binaries in /zips/ (they are still bundled inside the tracked .zip files)
+# Exclude loose .jar binaries in /zips/ (they are still bundled inside the tracked .zip files)
 /zips/**/unsup.jar
+/zips/**/forge-*-installer.jar
+/zips/**/fabric-server-*.jar
 
 # Exclude local main-only override backup folder
 /main-overrides/
@@ -12,5 +14,5 @@
 # Exclude exported Modrinth modpacks
 *.mrpack
 
-# Excludes windows folder icon config
+# Exclude Windows folder icon settings
 desktop.ini

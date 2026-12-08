@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 
+# Updates custom .pw.toml URLs/hashes and runs packwiz refresh inside /dev/ or /main/
 run_refresh() {
     local target="$1"
 
@@ -11,12 +12,14 @@ run_refresh() {
     echo "=== Refreshing $target ==="
     (
         cd "$target" || exit 1
+        # Use $(pwd -W) so Git Bash passes a native Windows path to PowerShell
         powershell.exe -ExecutionPolicy Bypass -File "$(pwd -W)\\update-custom-toml.ps1"
         packwiz refresh
     )
     echo ""
 }
 
+# Rebuilds all 6 bootstrap .zip files inside /zips/
 run_zips() {
     if [ ! -f "./zips/zip-packs.ps1" ]; then
         echo "❌ Could not find ./zips/zip-packs.ps1!"
@@ -24,10 +27,11 @@ run_zips() {
     fi
 
     echo "=== Rebuilding Bootstrap Zips ==="
-    powershell.exe -ExecutionPolicy Bypass -File ./zips/zip-packs.ps1
+    powershell.exe -ExecutionPolicy Bypass -File "$(pwd -W)\\zips\\zip-packs.ps1"
     echo ""
 }
 
+# Downloads the latest unsup.jar into all /zips/ staging folders
 run_unsup() {
     if [ ! -f "./zips/update-unsup.ps1" ]; then
         echo "❌ Could not find ./zips/update-unsup.ps1!"
@@ -35,7 +39,19 @@ run_unsup() {
     fi
 
     echo "=== Downloading Latest unsup.jar ==="
-    powershell.exe -ExecutionPolicy Bypass -File ./zips/update-unsup.ps1
+    powershell.exe -ExecutionPolicy Bypass -File "$(pwd -W)\\zips\\update-unsup.ps1"
+    echo ""
+}
+
+# Downloads the matching Forge or Fabric server jar based on pack.toml
+run_loader() {
+    if [ ! -f "./zips/update-loader.ps1" ]; then
+        echo "❌ Could not find ./zips/update-loader.ps1!"
+        return 1
+    fi
+
+    echo "=== Checking Server Loader Jar ==="
+    powershell.exe -ExecutionPolicy Bypass -File "$(pwd -W)\\zips\\update-loader.ps1"
     echo ""
 }
 
@@ -56,15 +72,16 @@ case "$1" in
     unsup)
         run_unsup
         ;;
+    loader)
+        run_loader
+        ;;
     *)
-        echo "Usage: ./refresh [dev | main | all | zips | unsup]"
-        echo "  ./refresh dev   -> Updates URLs/hashes and runs packwiz refresh in /dev/"
-        echo "  ./refresh main  -> Updates URLs/hashes and runs packwiz refresh in /main/"
-        echo "  ./refresh all   -> Runs both /dev/ and /main/"
-        echo "  ./refresh zips  -> Rebuilds CurseForge, Prism, and Server zips in /zips/"
-        echo "  ./refresh unsup -> Downloads the latest unsup.jar into all /zips/ folders"
+        echo "Usage: ./refresh [dev | main | all | zips | unsup | loader]"
+        echo "  ./refresh dev    -> Updates URLs/hashes and runs packwiz refresh in /dev/"
+        echo "  ./refresh main   -> Updates URLs/hashes and runs packwiz refresh in /main/"
+        echo "  ./refresh all    -> Runs both /dev/ and /main/"
+        echo "  ./refresh zips   -> Rebuilds CurseForge, Prism, and Server zips in /zips/"
+        echo "  ./refresh unsup  -> Downloads the latest unsup.jar into all /zips/ folders"
+        echo "  ./refresh loader -> Downloads the matching Forge or Fabric server jar from pack.toml"
         ;;
 esac
-
-# Uncomment the line below to pause before closing if you run this script by double-clicking it:
-# read -n 1 -s -r -p "Press any key to exit..." && echo ""

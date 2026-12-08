@@ -16,14 +16,17 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 ## Changelog
 
 ### Dec 7, 2026
+* Add Forge jar to server zip
+
+<details>
+<summary>Older Updates</summary>
+
+### Dec 7, 2026
 * Removed mod pack-analytics.
 * Modified zips to include repo name.
 * Cleaned up some files to be server-side or client-side only.
 * Moved two data packs that somehow ended up in shaderpacks dir
 * MIJ title screen graphic now takes you to the mod list!
-
-<details>
-<summary>Older Updates</summary>
 
 ### Dec 7, 2026
 * Migrated over FN-MIJ to MIJ/dev. Untested. May still have packwiz configs to iron out.
