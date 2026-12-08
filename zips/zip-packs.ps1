@@ -1,5 +1,14 @@
-# Safeguard: auto-download unsup.jar if missing (e.g., right after cloning the repo)
-if (-not (Test-Path (Join-Path $PSScriptRoot "main\Server\unsup.jar"))) {
+# Safeguard: auto-download unsup.jar if missing from ANY staging folder
+$ExpectedUnsup = @(
+    "main\CurseForge\overrides\unsup.jar",
+    "dev\CurseForge\overrides\unsup.jar",
+    "main\Prism\.minecraft\unsup.jar",
+    "dev\Prism\.minecraft\unsup.jar",
+    "main\Server\unsup.jar",
+    "dev\Server\unsup.jar"
+)
+
+if ($ExpectedUnsup | Where-Object { -not (Test-Path (Join-Path $PSScriptRoot $_)) }) {
     & (Join-Path $PSScriptRoot "update-unsup.ps1")
 }
 
