@@ -15,6 +15,14 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 
 ## Changelog
 
+### Dec 9, 2026
+`dev` & `main`
+* unsup 1.3.0 -> [v1.3-snap.272+8777a4129b](https://git.sleeping.town/exa/unsup/releases/tag/SNAPSHOT) (support to download TRMT 1.0.2)
+* zips updated
+
+<details>
+<summary>Older Updates</summary>
+
 ### Dec 8, 2026
 `dev` **Push 2**
 * Fixed unsup dialog color that had low visibility
@@ -29,17 +37,14 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 `dev` **Push 1**
 * Removed lazy default ops.json, put default world in server zip, rebalancing the lazy.
 
-<details>
-<summary>Older Updates</summary>
-
 ### Dec 7, 2026
 `dev` **Push 6**
 * Fixed client vs server side mod so I can join the test server
 
-`dev` **Push 5**
+`dev` & `main` **Push 5**
 * Forgot to add unsup.jar! Pretty important! Zips updated.
 
-`dev` **Push 4**
+`dev` & `main` **Push 4**
 * Add java args for server (I CAN FINALLY TEST SERVER!?)
 
 `dev` **Push 3**
