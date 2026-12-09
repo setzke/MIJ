@@ -16,31 +16,43 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 ## Changelog
 
 ### Dec 8, 2026
+`dev` **Push 2**
+* Fixed unsup dialog color that had low visibility
+* Fix so mod menu is available on title screen (logo)
+* Refesh dev MOTD to stand out more.
+* Added JVM to Prism instances so Discord registers Minecraft is being played.
+* Added better formatting to some readme changelog entries
+* TRMT 1.0.1 -> 1.0.2
+* Fixed lootr chests in building near spawn (weren't gold)
+* Added preset config for Security Craft
+
+`dev` **Push 1**
 * Removed lazy default ops.json, put default world in server zip, rebalancing the lazy.
 
 <details>
 <summary>Older Updates</summary>
 
 ### Dec 7, 2026
+`dev` **Push 6**
 * Fixed client vs server side mod so I can join the test server
 
-### Dec 7, 2026
+`dev` **Push 5**
 * Forgot to add unsup.jar! Pretty important! Zips updated.
 
-### Dec 7, 2026
+`dev` **Push 4**
 * Add java args for server (I CAN FINALLY TEST SERVER!?)
 
-### Dec 7, 2026
+`dev` **Push 3**
 * Add Forge jar to server zip
 
-### Dec 7, 2026
+`dev` **Push 2**
 * Removed mod pack-analytics.
 * Modified zips to include repo name.
 * Cleaned up some files to be server-side or client-side only.
 * Moved two data packs that somehow ended up in shaderpacks dir
 * MIJ title screen graphic now takes you to the mod list!
 
-### Dec 7, 2026
+`dev` **Push 1**
 * Migrated over FN-MIJ to MIJ/dev. Untested. May still have packwiz configs to iron out.
 
 ### Dec 6, 2026

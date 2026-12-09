@@ -1053,10 +1053,6 @@ file = "config/fancymenu/customization/mainsettings.txt"
 hash = "d5a37f283c7b45b666eeb31e8ab8f7ff4eb5a372da897dc5aa51a9008276e064"
 
 [[files]]
-file = "config/fancymenu/customization/menu.txt"
-hash = "69a97944fb350b6381394991ac510aafc6a8965d69b23c19c05b1bd2c2bd4147"
-
-[[files]]
 file = "config/fancymenu/customization/mods.txt"
 hash = "b4d002ddb70f4fe5004e640ab2338127b9994329e6a0963c497f14d1c17e8113"
 
@@ -2982,6 +2978,10 @@ hash = "e335b70471b1d76a2f9548f216e6fc7251e31395b631b4189e008e24e95c1662"
 [[files]]
 file = "configureddefaults/config/nukacraft-client.toml"
 hash = "e804ebd13abd9cd63ea83241ec937748e61fdcbc3b6251aee9d5007a2535ea5b"
+
+[[files]]
+file = "configureddefaults/config/securitycraft-client.toml"
+hash = "11c841a2a67db548e7ca483df071793c4a34fc7444469d7b95964dab5f8c3a5e"
 
 [[files]]
 file = "configureddefaults/config/xaerohud.txt"
@@ -7639,7 +7639,7 @@ metafile = true
 
 [[files]]
 file = "mods/trmt-reimagined.pw.toml"
-hash = "e7865c7894c8f9322aab023181cdbeb83859d0030c54e9bd470b4db29694d0bb"
+hash = "3d6a59c2706ff2ebcc00fedf67ffca0ae5ca07a6f75710ae12c66bf5dc41b11d"
 metafile = true
 
 [[files]]
@@ -7983,7 +7983,7 @@ metafile = true
 
 [[files]]
 file = "server.properties.pw.toml"
-hash = "0a1a8a711fba0214feead565c76709d8b38df021e28574fd0daf9e1bec57c352"
+hash = "13dd187f3644afe45267412a0c0f55b49c83292adfb07c9e9ac9b33b62f8d189"
 metafile = true
 
 [[files]]

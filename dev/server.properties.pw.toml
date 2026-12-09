@@ -5,4 +5,4 @@ side = "server"
 [download]
 url = "https://setzke.github.io/MIJ/dev/server.properties"
 hash-format = "sha256"
-hash = "7529907819af6edd308cb84a5d635dda6662adb4caecb095495caf23ab8e1c78"
+hash = "d05c4192634ee221d5e38974cef40ca2975a12c36602ff76ff8c0d4a2e2d238e"
