@@ -7,7 +7,7 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 
 ### Downloads
 
-| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.1.9-orange) |
+| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.1.12-orange) |
 | :--- | :--- | :--- |
 | **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/MIJ/zips/main/MIJ-Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/MIJ/zips/dev/MIJ-dev-Prism.zip) |
 | **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/MIJ/zips/main/MIJ-CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/MIJ/zips/dev/MIJ-dev-CurseForge.zip) |
