@@ -17,8 +17,16 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 ## Changelog
 
 ### Dec 9, 2026
+`dev` **v0.1.11**
+* Removed butchery default config file so custom file takes
+* Waystone in server house still broken. Hopefully not after this update!
 
-`dev` **V0.1.10**
+<details>
+<summary>Older Updates</summary>
+
+### Dec 9, 2026
+
+`dev` **v0.1.10**
 * fix waystone, trial 2!
 * modify waystone settings: inverse cost, can't rename others' stones
 * distant horizon setting: no garbage collection warning
@@ -36,9 +44,6 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 `main` & `dev` **v0.1.8**
 * unsup 1.3.0 -> [v1.3-snap.272+8777a4129b](https://git.sleeping.town/exa/unsup/releases/tag/SNAPSHOT) (support to download TRMT 1.0.2)
 * zips updated
-
-<details>
-<summary>Older Updates</summary>
 
 ### Dec 8, 2026
 `dev` **v0.1.7**
