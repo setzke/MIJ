@@ -16,7 +16,7 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 
 ## Changelog
 
-### Dec 9, 2026
+### Dec 10, 2026
 `dev` **v0.1.11**
 * Removed butchery default config file so custom file takes
 * Waystone in server house still broken. Hopefully not after this update!
