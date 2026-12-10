@@ -17,6 +17,11 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 ## Changelog
 
 ### Dec 10, 2026
+`dev` **v0.1.12**
+* Found old Region + Waystones world file combo where waystone wasn't broken
+* imported old data to default world, then re-fixed loot chests and ladder
+* server zip updated with new world, again, to fix waystone, again. For real this time?
+
 `dev` **v0.1.11**
 * Removed butchery default config file so custom file takes
 * Waystone in server house still broken. Hopefully not after this update!
