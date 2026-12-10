@@ -7978,12 +7978,12 @@ metafile = true
 
 [[files]]
 file = "server-icon.pw.toml"
-hash = "17d2c4bd9a6a67a5d573e8ce2bd129fcaac821891a2687cc45b6b9107c3e7183"
+hash = "7434d9019ba8e6df903539c73f98262823cb1798d04fc563fe2ee39918902ccf"
 metafile = true
 
 [[files]]
 file = "server.properties.pw.toml"
-hash = "13dd187f3644afe45267412a0c0f55b49c83292adfb07c9e9ac9b33b62f8d189"
+hash = "fe6181c93eae88624e122cc7473f7ef77f0673304f7b2d9b722ff5c25974305b"
 metafile = true
 
 [[files]]
