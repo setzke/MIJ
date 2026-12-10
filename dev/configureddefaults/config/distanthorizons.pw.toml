@@ -5,4 +5,4 @@ side = "client"
 [download]
 url = "https://setzke.github.io/MIJ/dev/configureddefaults/config/DistantHorizons.toml"
 hash-format = "sha256"
-hash = "25cc2a66f136fafa0310053e90ed3ea8c4263b11078904df8b18fd312d2b1abe"
+hash = "4044c74f730938ac80ad7c16ca58081388a7283b77b87bb380293ec9732d85d2"

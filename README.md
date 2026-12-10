@@ -17,6 +17,14 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 ## Changelog
 
 ### Dec 9, 2026
+
+`dev` **V0.1.10**
+* fix waystone, trial 2!
+* modify waystone settings: inverse cost, can't rename others' stones
+* distant horizon setting: no garbage collection warning
+* streams reflowing config: no welcome message
+* butchery config: turn off welcome message, add first-join book
+
 `dev` **v0.1.9**
 * MOTD update, to stand out even more.
 * replaced server-icon with dev version

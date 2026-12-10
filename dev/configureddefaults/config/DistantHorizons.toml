@@ -1,6 +1,13 @@
 _version = 5
 
 [client]
+	[common.logging]
+		[common.logging.warning]
+			#
+			# If enabled, a chat message will be displayed in chat if the garbage 
+			# collector Java is currently using is known 
+			# to cause frame stuttering and/or other issues.
+			showGarbageCollectorWarning = false
 	[client.advanced.debugging]
 		#
 		# What renderer is active? 

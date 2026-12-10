@@ -1,12 +1,12 @@
 name = "Midnight in January"
 author = "Blood Moon Sanctuary"
-version = "1.0.0"
+version = "0.1.10"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d07b0c90971df784c72b1caccd30c21e422d7aca223d84559a9e087108c994ff"
+hash = "41093882bf2be7198b41b7a7bbb7abf552aca6b2c6e388818bf2d885f0e519fb"
 
 [versions]
 forge = "47.4.28"

@@ -2875,10 +2875,6 @@ file = "config/watut-server.toml"
 hash = "690202e25181bb7ab70d0cd61cf05fa84d45117764dc3bf3498457dc13309c65"
 
 [[files]]
-file = "config/waystones-common.toml"
-hash = "88e50a993e2368fd822d968ed0254eb6afa914cc4dd42747d8817137f6bd3b7b"
-
-[[files]]
 file = "config/xenon++.toml"
 hash = "6d71b0bc6b0ec6a4a37f1e047d727d12f84467606ed3f3719359a53dc6afc7b5"
 
@@ -2939,6 +2935,10 @@ file = "configureddefaults/README.md"
 hash = "7d856d3f9655abc661ac67b450a0c956bbf80323786b407301fbdca02d2c5b8b"
 
 [[files]]
+file = "configureddefaults/config/Butchery.toml"
+hash = "f2a73235a1c25a2246d4d03d659805c1b11c0de8fb909d24401819a877a35a9a"
+
+[[files]]
 file = "configureddefaults/config/adorablehamsterpets/ui.toml"
 hash = "47631363858d89e1bcf4a30e0b8be826800e8b9b171803fc02b9861ad2db7880"
 
@@ -2952,7 +2952,7 @@ hash = "196b9a9c022bfa77cfd97cdadc40c40853ddead525954353003dac3c2dcb675c"
 
 [[files]]
 file = "configureddefaults/config/distanthorizons.pw.toml"
-hash = "0f2fa6ccde823cd48d1a8c9101976f34af9343a3fc74a9b1b117e9be488968c4"
+hash = "8ae32c5404af6ef001b56e6a911854b4d9c6ec473e339a3b471d099f9f630691"
 metafile = true
 
 [[files]]
@@ -2982,6 +2982,14 @@ hash = "e804ebd13abd9cd63ea83241ec937748e61fdcbc3b6251aee9d5007a2535ea5b"
 [[files]]
 file = "configureddefaults/config/securitycraft-client.toml"
 hash = "11c841a2a67db548e7ca483df071793c4a34fc7444469d7b95964dab5f8c3a5e"
+
+[[files]]
+file = "configureddefaults/config/streamsreflowing.properties"
+hash = "714894426374698315cac43a1a75111495af2eae7489bc6d70d56697c10d2109"
+
+[[files]]
+file = "configureddefaults/config/waystones-common.toml"
+hash = "f0b513ad7e3cddbccd338043a88c843552fd08f2a2a9335df00f6376a5859d5a"
 
 [[files]]
 file = "configureddefaults/config/xaerohud.txt"
