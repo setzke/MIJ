@@ -7,7 +7,7 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 
 ### Downloads
 
-| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v1.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v1.0.0-orange) |
+| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v1.0.1-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v1.0.1-orange) |
 | :--- | :--- | :--- |
 | **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/MIJ/zips/main/MIJ-Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/MIJ/zips/dev/MIJ-dev-Prism.zip) |
 | **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/MIJ/zips/main/MIJ-CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/MIJ/zips/dev/MIJ-dev-CurseForge.zip) |
@@ -15,6 +15,13 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 
 
 ## Changelog
+
+### Dec 11, 2026
+`main` & `dev` **v1.0.1**
+* remove pre-touch from default java flags for server
+
+<details>
+<summary>Older Updates</summary>
 
 ### Dec 10, 2026
 `main` & `dev` **v1.0.0**
@@ -30,9 +37,6 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 `dev` **v0.1.11**
 * Removed butchery default config file so custom file takes
 * Waystone in server house still broken. Hopefully not after this update!
-
-<details>
-<summary>Older Updates</summary>
 
 ### Dec 9, 2026
 
