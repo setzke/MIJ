@@ -1,6 +1,7 @@
 # Modpack Scratchpad & TODO
 
 ## High Priority
+- Test CurseForge pack
 - Fix conflicting keybinds
 - Remove starter books and make available in spawn
 
