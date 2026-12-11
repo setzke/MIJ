@@ -1,6 +1,6 @@
 # Midnight in January
 
-A custom horror-themed modpack built for a small community of friends, based on Fear Nightfall: Remains of Chaos. Powered by `packwiz` and `unsup` so everyone gets automatic mod and config updates without CurseForge third-party mod restrictions.
+A custom horror-themed modpack built for a small community of friends, based on [Fear Nightfall: Remains of Chaos](https://www.curseforge.com/minecraft/modpacks/fear-nightfall/files/9389072). Powered by `packwiz` and `unsup` so everyone gets automatic mod and config updates without CurseForge third-party mod restrictions.
 
 > **⚠️ CurseForge Users:**  
 After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar` to **Additional Arguments** *before* launching for the first time, otherwise mods and default keybinds will not download.
@@ -17,6 +17,9 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 ## Changelog
 
 ### Dec 11, 2026
+
+* Linked base modpack in description
+
 `main` & `dev` **v1.0.2**
 * Fixed MOTD duplicate message in `dev`
 * Fixed `main` unsup grabbing `dev` instead of self
