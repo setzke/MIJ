@@ -16,6 +16,17 @@ run_refresh() {
         powershell.exe -ExecutionPolicy Bypass -File "$(pwd -W)\\update-custom-toml.ps1"
         packwiz refresh
     )
+
+    local ver
+    ver=$(grep -E '^version\s*=' "$target/pack.toml" | sed -E 's/^version\s*=\s*"([^"]+)".*/\1/')
+    if [ -n "$ver" ] && [ -f "README.md" ]; then
+        if [ "$target" = "main" ]; then
+            sed -i -E "s|(Main%20\(Stable\)-v)[^-]+(-brightgreen)|\1${ver}\2|" README.md
+        elif [ "$target" = "dev" ]; then
+            sed -i -E "s|(Dev%20\(Testing\)-v)[^-]+(-orange)|\1${ver}\2|" README.md
+        fi
+    fi
+
     echo ""
 }
 
