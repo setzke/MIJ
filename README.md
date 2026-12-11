@@ -7,7 +7,7 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 
 ### Downloads
 
-| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v1.0.1-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v1.0.1-orange) |
+| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v1.0.2-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v1.0.2-orange) |
 | :--- | :--- | :--- |
 | **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/MIJ/zips/main/MIJ-Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/MIJ/zips/dev/MIJ-dev-Prism.zip) |
 | **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/MIJ/zips/main/MIJ-CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/MIJ/zips/dev/MIJ-dev-CurseForge.zip) |
@@ -17,6 +17,10 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 ## Changelog
 
 ### Dec 11, 2026
+`main` & `dev` **v1.0.2**
+* Fixed MOTD duplicate message in `dev`
+* Fixed `main` unsup grabbing `dev` instead of self
+
 `main` & `dev` **v1.0.1**
 * remove pre-touch from default java flags for server
 
