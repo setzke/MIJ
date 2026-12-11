@@ -2,6 +2,7 @@
 
 ## High Priority
 - Test CurseForge pack
+- Differentiate between server or client update, so viewer knows whether to care
 - Fix conflicting keybinds
 - Remove starter books and make available in spawn
 
