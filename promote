@@ -15,11 +15,7 @@ fi
 
 echo ""
 echo "=== 1. Mirroring /dev/ -> /main/ ==="
-if [ -f "main/pack.toml" ]; then
-    robocopy dev main //MIR //XF index.toml pack.toml //NJH //NJS //NDL
-else
-    robocopy dev main //MIR //XF index.toml //NJH //NJS //NDL
-fi
+robocopy dev main //MIR //NJH //NJS //NDL
 
 if [ -d "main-overrides" ]; then
     echo ""

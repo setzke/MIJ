@@ -1,0 +1,13 @@
+name = "MezzConfigGUI"
+filename = "mezz_config_gui-1.20.1-forge-mc1.20.1-0.7.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "564a52516ffb30e14dd13cf51ad879722b1a0cac"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9715338
+project-id = 1700987

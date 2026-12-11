@@ -1,0 +1,13 @@
+name = "Arcane Regalia"
+filename = "arcane_regalia-1.20.1-forge-1.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d38c59bfec222a98a4df2c726d4725200c22d338"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9677623
+project-id = 1813797

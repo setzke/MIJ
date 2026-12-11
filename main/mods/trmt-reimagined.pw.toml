@@ -1,0 +1,13 @@
+name = "TRMT: Reimagined (The Roads More Travelled)"
+filename = "trmtr-1.20.1-1.0.2-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5647c444cfafe5f0f7608a8d04c4389701dfa62a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10130725
+project-id = 1725455

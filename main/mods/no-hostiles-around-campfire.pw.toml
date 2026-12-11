@@ -1,0 +1,13 @@
+name = "No Hostiles Around Campfire"
+filename = "nohostilesaroundcampfire-1.20.1-8.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9a91f035bfa3def7f92774a6d6bb1784ae55409f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9374484
+project-id = 347394

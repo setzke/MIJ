@@ -7,7 +7,7 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 
 ### Downloads
 
-| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.1.12-orange) |
+| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v1.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v1.0.0-orange) |
 | :--- | :--- | :--- |
 | **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/MIJ/zips/main/MIJ-Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/MIJ/zips/dev/MIJ-dev-Prism.zip) |
 | **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/MIJ/zips/main/MIJ-CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/MIJ/zips/dev/MIJ-dev-CurseForge.zip) |
@@ -17,6 +17,11 @@ After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar`
 ## Changelog
 
 ### Dec 10, 2026
+`main` & `dev` **v1.0.0**
+* replaced that light block from v0.1.9 after I forgot in last update's reset
+* admired the fixed waystone
+* Pushed Dev to Main!
+
 `dev` **v0.1.12**
 * Found old Region + Waystones world file combo where waystone wasn't broken
 * imported old data to default world, then re-fixed loot chests and ladder

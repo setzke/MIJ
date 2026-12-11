@@ -1,0 +1,13 @@
+name = "Pack Engine"
+filename = "packengine-forge-1.20.1-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b55fc67fbaeea01d75711cf6e77c64000837c543"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9667040
+project-id = 1570669

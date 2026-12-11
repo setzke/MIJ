@@ -1,0 +1,8 @@
+name="Distant Horizons configuration for client"
+filename = "DistantHorizons.toml"
+side = "client"
+
+[download]
+url = "https://setzke.github.io/MIJ/main/configureddefaults/config/DistantHorizons.toml"
+hash-format = "sha256"
+hash = "4044c74f730938ac80ad7c16ca58081388a7283b77b87bb380293ec9732d85d2"

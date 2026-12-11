@@ -1,0 +1,13 @@
+name = "Intrusion"
+filename = "intrusion-forge-1.20.1-0.1.1-BETA.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "03055cadb6699bbc54bba6649a730ddebe8d001f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9667121
+project-id = 1719585

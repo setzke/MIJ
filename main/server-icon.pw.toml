@@ -1,0 +1,8 @@
+name = "server icon"
+filename = "server-icon.png"
+side = "server"
+
+[download]
+url = "https://setzke.github.io/MIJ/main/server-icon.png"
+hash-format = "sha256"
+hash = "68151c6d6ce26de5a0ed4a9409d3888a069eb0b2b48f3b2c7698c00ea382e18b"

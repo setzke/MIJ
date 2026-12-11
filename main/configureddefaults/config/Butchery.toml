@@ -1,0 +1,7 @@
+
+[General]
+	#Sends a message to the player when first joining a world.
+	"Welcome Message" = false
+	#Give the butchers guide on first join.
+	"First Join Book" = true
+	

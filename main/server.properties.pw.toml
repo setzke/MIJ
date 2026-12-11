@@ -1,0 +1,8 @@
+name = "Server Configuration"
+filename = "server.properties"
+side = "server"
+
+[download]
+url = "https://setzke.github.io/MIJ/main/server.properties"
+hash-format = "sha256"
+hash = "465332f4e429c8e0ddfb0a79371ff2e03d5d43c3730988d40a1ff3031cfa50a7"
